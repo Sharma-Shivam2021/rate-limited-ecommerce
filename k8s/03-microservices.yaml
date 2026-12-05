@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: inventory-service
-          image: us-central1-docker.pkg.dev/<PROJECT_ID>/ecommerce-repo/inventory-service:v1
+          image: shivam2571/ecommerce-inventory-service:v1
           envFrom:
             - configMapRef:
                 name: ecommerce-config
@@ -67,7 +67,7 @@ spec:
     spec:
       containers:
         - name: auth-service
-          image: us-central1-docker.pkg.dev/<PROJECT_ID>/ecommerce-repo/auth-service:v1
+          image: shivam2571/ecommerce-auth-service:v1
           envFrom:
             - configMapRef:
                 name: ecommerce-config
@@ -120,7 +120,7 @@ spec:
     spec:
       containers:
         - name: order-services
-          image: us-central1-docker.pkg.dev/<PROJECT_ID>/ecommerce-repo/order-services:v1
+          image: shivam2571/ecommerce-order-services:v1
           envFrom:
             - configMapRef:
                 name: ecommerce-config
